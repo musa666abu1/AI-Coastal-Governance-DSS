@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite this repository."
+title: "AI-Coastal-Governance-DSS"
+type: software
+authors:
+  - family-names: "Musa"
+    given-names: "Md Abu"
+repository-code: "https://github.com/musa666abu1/AI-Coastal-Governance-DSS"
+url: "https://github.com/musa666abu1/AI-Coastal-Governance-DSS"
+license: "MIT"
+abstract: >-
+  Research code supporting an AI-driven decision support system
+  for coastal governance in the northern Bay of Bengal.
+  The project integrates multi-source oceanographic data,
+  tabular machine learning, model validation, SHAP explainability,
+  and spatial environmental risk assessment.
+keywords:
+  - Coastal governance
+  - Oceanography
+  - Decision support systems
+  - Machine learning
+  - Bay of Bengal
