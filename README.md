@@ -5,7 +5,7 @@
 An AI-Driven Decision Support System for Coastal Governance:
 Leveraging Tabular Oceanographic Intelligence in Evidence-Based Regional Policy
 
-**Author:** Md Abu Musa  
+** Authors:** Md Abu Musa, Nushrat Binte Newaj, Sheikh Fahim Faysal Sowrav
 **Institution:** Bangladesh Maritime University, Bangladesh
 
 ## 1. Project Overview
