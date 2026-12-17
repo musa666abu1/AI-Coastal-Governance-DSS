@@ -1,0 +1,8 @@
+Governance principle,Safeguard in this study,Evidence,Status
+Algorithmic transparency,Open predictor list; global and local explanations with SHAP,Figures 12-13; Table 7,Implemented
+Reproducibility,Fixed random seeds; download manifest with SHA-256; code and cleaned data in a public repository,manifest.json; notebooks,Implemented (repository DOI to be added)
+Predictive reliability,"Time hold-out, spatial block cross-validation, climatology and persistence baselines, month-block bootstrap",Figures 9-10; Tables 5-6,Implemented
+Uncertainty communication,"Calibration curves, confidence intervals, relative (tercile) risk classes","Figures 11, 14; Table 5",Implemented
+Data governance and security,Public environmental data only; no personal data; access control for any operational service,Table 1,Partly implemented (operational service not built)
+Accountability,"Named data steward, version-controlled model card, scheduled re-training and audit",Not applicable to figures,Proposed
+Multi-stakeholder participation,"Co-review of risk classes with fisheries, disaster and coastal agencies; feedback loop",Not applicable to figures,Proposed

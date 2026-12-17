@@ -1,0 +1,9 @@
+Target,Model,Spatial CV ROC-AUC mean,SD,Spatial CV PR-AUC mean,PR SD,Time hold-out ROC-AUC,Difference (spatial - time)
+bloom,XGBoost,0.811,0.087,0.439,0.111,0.731,0.081
+bloom,LightGBM,0.733,0.095,0.301,0.076,0.733,-0.001
+bloom,Random forest,0.848,0.089,0.532,0.133,0.744,0.104
+bloom,Logistic regression,0.683,0.096,0.195,0.053,0.718,-0.036
+wave,XGBoost,0.911,0.01,0.607,0.038,0.741,0.17
+wave,LightGBM,0.885,0.016,0.573,0.031,0.635,0.251
+wave,Random forest,0.984,0.007,0.919,0.026,0.728,0.256
+wave,Logistic regression,0.873,0.006,0.429,0.023,0.77,0.103

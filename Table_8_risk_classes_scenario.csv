@@ -1,0 +1,8 @@
+Metric,Baseline,Scenario,Change
+Scenario definition,Observed 2018-2024 inputs,"sst +1, so -1",
+Cells in Low risk class (%),33.3069,0.0,-33.3069
+Cells in Medium risk class (%),33.3069,16.2569,-17.05
+Cells in High risk class (%),33.3862,83.7431,50.3569
+Mean bloom probability,0.0848,0.1032,0.0183
+Mean high-wave probability,0.1012,0.1083,0.0071
+Mean risk index,0.093,0.1057,0.0127

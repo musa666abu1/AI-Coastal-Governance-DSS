@@ -1,0 +1,9 @@
+Target,Model,Tuning,Settings
+bloom,XGBoost,"Random search (10 trials), validation PR-AUC, early stopping 30 rounds",max_depth=6; learning_rate=0.1; subsample=1.0; colsample_bytree=0.6; min_child_weight=5; reg_lambda=5.0; n_estimators=59
+bloom,LightGBM,"Random search (10 trials), validation PR-AUC, early stopping 30 rounds",num_leaves=15; learning_rate=0.1; min_child_samples=100; subsample=0.85; colsample_bytree=0.8; reg_lambda=10.0; n_estimators=14
+bloom,Random forest,Fixed,n_estimators=150; min_samples_leaf=10; max_features=sqrt; max_samples=0.3; median imputation
+bloom,Logistic regression,Fixed,"L2 penalty, C=1.0; median imputation; standardised inputs"
+wave,XGBoost,"Random search (10 trials), validation PR-AUC, early stopping 30 rounds",max_depth=3; learning_rate=0.03; subsample=1.0; colsample_bytree=0.6; min_child_weight=20; reg_lambda=5.0; n_estimators=47
+wave,LightGBM,"Random search (10 trials), validation PR-AUC, early stopping 30 rounds",num_leaves=15; learning_rate=0.1; min_child_samples=50; subsample=0.85; colsample_bytree=0.8; reg_lambda=5.0; n_estimators=1
+wave,Random forest,Fixed,n_estimators=150; min_samples_leaf=10; max_features=sqrt; max_samples=0.3; median imputation
+wave,Logistic regression,Fixed,"L2 penalty, C=1.0; median imputation; standardised inputs"

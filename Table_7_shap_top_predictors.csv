@@ -1,0 +1,21 @@
+Target,Rank,Predictor,Mean |SHAP|,Share of total (%)
+bloom,1,msl,0.2486,9.5342
+bloom,2,logchl,0.2392,9.1742
+bloom,3,wspd,0.2052,7.8694
+bloom,4,sst_anom,0.1833,7.0306
+bloom,5,hs_lag2,0.1329,5.0994
+bloom,6,wspd_lag2,0.1203,4.6139
+bloom,7,logchl_anom,0.1159,4.4439
+bloom,8,sst_lag2,0.1118,4.2902
+bloom,9,so,0.0983,3.7693
+bloom,10,dist_coast,0.0947,3.6309
+wave,1,msl,0.6064,39.6384
+wave,2,month_cos,0.2452,16.029
+wave,3,month_sin,0.1702,11.1255
+wave,4,sst,0.102,6.6666
+wave,5,wspd_anom,0.0732,4.7832
+wave,6,sst_lag2,0.0658,4.303
+wave,7,precip,0.0445,2.9077
+wave,8,cyc_wind,0.0444,2.8995
+wave,9,hs_lag2,0.0344,2.2485
+wave,10,wspd,0.0267,1.7474

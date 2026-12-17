@@ -1,0 +1,10 @@
+Dataset / product,Source,Variables,Period requested,Use in this study,SHA-256 (first 12)
+cmems_mod_glo_phy_my_0.083deg_P1M-m,Copernicus Marine Service,"thetao, so",2003-01-01 to 2024-12-31,"Predictor: SST, salinity",1c34f64c91a8
+cmems_mod_glo_wav_my_0.2deg_PT3H-i,Copernicus Marine Service,VHM0,2003-01-01 to 2024-12-31,Predictor and target: Hs,e009839f199b
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-cl,https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.NI.list.v04r01.csv,,,Predictor: cyclone exposure,b30984b56c42
+https://psmsl.org/data/obtaining/rlr.monthly.data/rlr_monthly.zip,https://psmsl.org/data/obtaining/rlr.monthly.data/rlr_monthly.zip,,,Not used here (optional tide-gauge validation),20027f136387
+cmems_obs-oc_glo_bgc-plankton_my_l4-multi-4km_P1M,Copernicus Marine Service,CHL,2003-01-01 to 2024-12-31,Predictor and target: Chl-a,dfd60b03c716
+cmems_obs-sl_glo_phy-ssh_my_allsat-l4-duacs-0.125deg_P1D,Copernicus Marine Service,"sla, adt",2003-01-01 to 2024-12-31,"Predictor: SLA, ADT",23053c4c77fd
+direct/ibtracs_NI_study_area.csv,derived from ibtracs_NI.csv,,,Predictor: cyclone exposure,84e4e1a92223
+reanalysis-era5-single-levels-monthly-means,"ERA5, Copernicus Climate Data Store","10 m u and v wind, mean sea level pressure, total precipitation, SST",2003-01 to 2024-12,"Predictor: wind, pressure, rain",22 yearly files
+gebco_2026_n23.0_s20.0_w88.0_e93.0.nc,GEBCO,elevation / bathymetry,static,"Predictor: depth, slope, distance to coast",0e32e9c82996
