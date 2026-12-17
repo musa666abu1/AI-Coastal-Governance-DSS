@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+xarray
+netCDF4
+matplotlib
+scikit-learn
+xgboost
+lightgbm
+shap
+cartopy
+geopandas
